@@ -1,0 +1,133 @@
+/* General styling */
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #f1f5f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #1e293b;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  width: 600px;
+  max-width: 95%;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #a5b4fc;
+}
+
+/* Form */
+form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+form input, form button {
+  padding: 0.6rem;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+}
+
+#todo-input {
+  flex: 2;
+}
+
+#date-input {
+  flex: 1;
+}
+
+#add-btn {
+  background: #6366f1;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#add-btn:hover {
+  background: #4f46e5;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.actions button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#filter-btn {
+  background: #22d3ee;
+  color: #0f172a;
+}
+
+#delete-all-btn {
+  background: #ef4444;
+  color: white;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #0f172a;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+thead {
+  background: #334155;
+}
+
+thead th {
+  padding: 0.8rem;
+  text-align: left;
+  color: #cbd5e1;
+}
+
+tbody td {
+  padding: 0.8rem;
+  border-top: 1px solid #334155;
+}
+
+.empty {
+  text-align: center;
+  padding: 1rem;
+  color: #94a3b8;
+}
+
+/* Action buttons */
+.done-btn {
+  background: #22c55e;
+  color: white;
+  padding: 0.3rem 0.7rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 0.3rem;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  padding: 0.3rem 0.7rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
